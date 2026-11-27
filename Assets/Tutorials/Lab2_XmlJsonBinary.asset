@@ -1,0 +1,2021 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9079873050261787320
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 104732cae7304104c9ddb15e0d039462, type: 3}
+  m_Name: LogContainsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.LogContainsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  contains: 'Loaded:'
+  _seen: 0
+--- !u!114 &-9076947046484972783
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "public interface IPreferencesStorage\n{\n    void Save(GamePreferencesData data, string path);\n    GamePreferencesData Load(string path);\n}"
+--- !u!114 &-8964469857120699393
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "\u2022 <b>XML \u0E41\u0E25\u0E30 JSON</b> \u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1F\u0E25\u0E4C\u0E02\u0E49\u0E2D\u0E04\u0E27\u0E32\u0E21 (Text file) \u0E40\u0E1B\u0E34\u0E14\u0E14\u0E49\u0E27\u0E22 text editor \u0E41\u0E25\u0E49\u0E27\u0E2D\u0E48\u0E32\u0E19\u0E40\u0E02\u0E49\u0E32\u0E43\u0E08\u0E44\u0E14\u0E49 \u0E21\u0E35\u0E42\u0E04\u0E23\u0E07\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E0B\u0E49\u0E2D\u0E19\u0E0A\u0E31\u0E49\u0E19 \u0E43\u0E0A\u0E49\u0E44\u0E14\u0E49\u0E01\u0E31\u0E1A\u0E2B\u0E25\u0E32\u0E22\u0E20\u0E32\u0E29\u0E32\u0E42\u0E1B\u0E23\u0E41\u0E01\u0E23\u0E21 JSON \u0E2A\u0E31\u0E49\u0E19\u0E01\u0E27\u0E48\u0E32\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E44\u0E21\u0E48\u0E21\u0E35\u0E41\u0E17\u0E47\u0E01\u0E1B\u0E34\u0E14 \u0E41\u0E25\u0E30\u0E21\u0E35 array \u0E43\u0E19\u0E15\u0E31\u0E27\n\n\u2022 <b>Binary</b> \u0E40\u0E01\u0E47\u0E1A\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1A\u0E15\u0E4C \u0E40\u0E1B\u0E34\u0E14\u0E14\u0E49\u0E27\u0E22 text editor \u0E41\u0E25\u0E49\u0E27\u0E2D\u0E48\u0E32\u0E19\u0E44\u0E21\u0E48\u0E2D\u0E2D\u0E01 \u0E44\u0E1F\u0E25\u0E4C\u0E40\u0E25\u0E47\u0E01\u0E41\u0E25\u0E30\u0E2D\u0E48\u0E32\u0E19\u0E40\u0E23\u0E47\u0E27 \u0E41\u0E15\u0E48\u0E01\u0E32\u0E23\u0E2D\u0E48\u0E32\u0E19\u0E44\u0E21\u0E48\u0E2D\u0E2D\u0E01\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E01\u0E32\u0E23\u0E23\u0E31\u0E01\u0E29\u0E32\u0E04\u0E27\u0E32\u0E21\u0E1B\u0E25\u0E2D\u0E14\u0E20\u0E31\u0E22 \u0E04\u0E19\u0E17\u0E35\u0E48\u0E15\u0E31\u0E49\u0E07\u0E43\u0E08\u0E22\u0E31\u0E07\u0E41\u0E01\u0E30\u0E44\u0E14\u0E49\n\n\u2022 \u0E44\u0E1F\u0E25\u0E4C\u0E02\u0E49\u0E2D\u0E04\u0E27\u0E32\u0E21\u0E40\u0E2B\u0E21\u0E32\u0E30\u0E01\u0E31\u0E1A\u0E07\u0E32\u0E19\u0E41\u0E1A\u0E1A <b>Data-driven</b> \u0E04\u0E37\u0E2D\u0E43\u0E2B\u0E49\u0E19\u0E31\u0E01\u0E2D\u0E2D\u0E01\u0E41\u0E1A\u0E1A\u0E40\u0E01\u0E21\u0E41\u0E01\u0E49\u0E04\u0E48\u0E32\u0E43\u0E19\u0E44\u0E1F\u0E25\u0E4C \u0E40\u0E0A\u0E48\u0E19 \u0E04\u0E27\u0E32\u0E21\u0E40\u0E23\u0E47\u0E27 \u0E2D\u0E31\u0E15\u0E23\u0E32\u0E01\u0E32\u0E23\u0E22\u0E34\u0E07 \u0E08\u0E33\u0E19\u0E27\u0E19\u0E28\u0E31\u0E15\u0E23\u0E39\u0E15\u0E48\u0E2D\u0E14\u0E48\u0E32\u0E19 \u0E42\u0E14\u0E22\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E41\u0E01\u0E49\u0E42\u0E04\u0E49\u0E14"
+--- !u!114 &-8726781029943646268
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5cfc507f6fb8d646aa0670041642b24, type: 3}
+  m_Name: ScriptExistsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.ScriptExistsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  typeName: IPreferencesStorage
+--- !u!114 &-8595014651549302727
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "using System.IO;\n\npublic class BinaryStorage : IPreferencesStorage\n{\n    public void Save(GamePreferencesData data, string path)\n    {\n        using var w = new BinaryWriter(File.Create(path));\n        w.Write(data.playerName);   // length-prefixed UTF-8 string\n        w.Write(data.score);        // 4 bytes\n        w.Write(data.musicVolume);  // 4 bytes\n        w.Write(data.sfxVolume);    // 4 bytes\n    }\n\n    public GamePreferencesData Load(string path)\n    {\n        using var r = new BinaryReader(File.OpenRead(path));\n        return new GamePreferencesData\n        {\n            // read in exactly the same order as written\n            playerName = r.ReadString(),\n            score = r.ReadInt32(),\n            musicVolume = r.ReadSingle(),\n            sfxVolume = r.ReadSingle()\n        };\n    }\n}"
+--- !u!114 &-8594897948497975067
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "\u0E44\u0E1F\u0E25\u0E4C PrefsSave.bin \u0E02\u0E2D\u0E07\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E0A\u0E38\u0E14\u0E19\u0E35\u0E49\u0E04\u0E27\u0E23\u0E21\u0E35\u0E02\u0E19\u0E32\u0E14 18 \u0E44\u0E1A\u0E15\u0E4C \u0E04\u0E37\u0E2D \u0E04\u0E27\u0E32\u0E21\u0E22\u0E32\u0E27\u0E0A\u0E37\u0E48\u0E2D 1 \u0E44\u0E1A\u0E15\u0E4C \u0E15\u0E31\u0E27\u0E2D\u0E31\u0E01\u0E29\u0E23 \"Alice\" 5 \u0E44\u0E1A\u0E15\u0E4C \u0E41\u0E25\u0E30\u0E15\u0E31\u0E27\u0E40\u0E25\u0E02\u0E2D\u0E35\u0E01\u0E2A\u0E32\u0E21\u0E04\u0E48\u0E32 \u0E04\u0E48\u0E32\u0E25\u0E30 4 \u0E44\u0E1A\u0E15\u0E4C"
+--- !u!114 &-8300279137291181068
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5cfc507f6fb8d646aa0670041642b24, type: 3}
+  m_Name: ScriptExistsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.ScriptExistsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  typeName: SaveLoadManager
+--- !u!114 &-8280755853623942273
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1261508b749e84eb39e81797b4ee50, type: 3}
+  m_Name: PropertyEqualsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.PropertyEqualsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectName: DropdownSaveType
+  componentTypeName: TMP_Dropdown
+  propertyPath: m_Options.m_Options.Array.data[2].m_Text
+  expected: Binary
+--- !u!114 &-7876012431269843913
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 SaveLoadManager.cs"
+  Text:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C\u0E0A\u0E37\u0E48\u0E2D SaveLoadManager \u0E41\u0E25\u0E49\u0E27\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48\u0E42\u0E04\u0E49\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14\u0E14\u0E49\u0E27\u0E22\u0E42\u0E04\u0E49\u0E14\u0E14\u0E49\u0E32\u0E19\u0E25\u0E48\u0E32\u0E07"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.ScriptExistsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -8300279137291181068}
+--- !u!114 &-7799109473050363495
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E40\u0E02\u0E49\u0E32 Play Mode"
+  Text:
+    m_Untranslated: "\u0E01\u0E14\u0E1B\u0E38\u0E48\u0E21 Play \u0E17\u0E35\u0E48 Toolbar"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.PlayModeCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -667610491639866503}
+--- !u!114 &-7655964517428522247
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1261508b749e84eb39e81797b4ee50, type: 3}
+  m_Name: PropertyEqualsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.PropertyEqualsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectName: DropdownSaveType
+  componentTypeName: TMP_Dropdown
+  propertyPath: m_Options.m_Options.Array.data[0].m_Text
+  expected: XML
+--- !u!114 &-7175734284162371664
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1261508b749e84eb39e81797b4ee50, type: 3}
+  m_Name: PropertyEqualsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.PropertyEqualsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectName: DropdownSaveType
+  componentTypeName: TMP_Dropdown
+  propertyPath: m_Options.m_Options.Array.size
+  expected: 3
+--- !u!114 &-6739278673177177298
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E40\u0E1E\u0E34\u0E48\u0E21 Dropdown"
+  Text:
+    m_Untranslated: "\u0E40\u0E1E\u0E34\u0E48\u0E21 UI (Canvas) > Dropdown - TextMeshPro \u0E0A\u0E37\u0E48\u0E2D <b>DropdownSaveType</b> \u0E41\u0E25\u0E49\u0E27\u0E41\u0E01\u0E49 Options \u0E40\u0E1B\u0E47\u0E19 XML, JSON, Binary \u0E15\u0E32\u0E21\u0E25\u0E33\u0E14\u0E31\u0E1A\u0E19\u0E35\u0E49 (\u0E25\u0E33\u0E14\u0E31\u0E1A\u0E2A\u0E33\u0E04\u0E31\u0E0D \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E42\u0E04\u0E49\u0E14\u0E43\u0E0A\u0E49\u0E40\u0E25\u0E02 0, 1, 2)"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.GameObjectsExistCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 6890889233294847976}
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.PropertyEqualsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -7175734284162371664}
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.PropertyEqualsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -7655964517428522247}
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.PropertyEqualsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -3239284582205650958}
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.PropertyEqualsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -8280755853623942273}
+--- !u!114 &-6419953884361442198
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63915dae80de0554382c0b4115941de7, type: 3}
+  m_Name: GameObjectsExistCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.GameObjectsExistCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectNames:
+  - InputFieldFileName
+--- !u!114 &-6139245655802919158
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 GamePreferencesData.cs"
+  Text:
+    m_Untranslated: "\u0E0A\u0E37\u0E48\u0E2D\u0E44\u0E1F\u0E25\u0E4C\u0E15\u0E49\u0E2D\u0E07\u0E15\u0E23\u0E07\u0E01\u0E31\u0E1A\u0E0A\u0E37\u0E48\u0E2D\u0E04\u0E25\u0E32\u0E2A"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.ScriptExistsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 8652403972383896401}
+--- !u!114 &-5748089463784923521
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E40\u0E1E\u0E34\u0E48\u0E21\u0E0A\u0E48\u0E2D\u0E07\u0E0A\u0E37\u0E48\u0E2D\u0E44\u0E1F\u0E25\u0E4C"
+  Text:
+    m_Untranslated: "\u0E40\u0E1E\u0E34\u0E48\u0E21 Input Field - TextMeshPro \u0E0A\u0E37\u0E48\u0E2D <b>InputFieldFileName</b> \u0E15\u0E31\u0E49\u0E07\u0E02\u0E49\u0E2D\u0E04\u0E27\u0E32\u0E21\u0E40\u0E23\u0E34\u0E48\u0E21\u0E15\u0E49\u0E19 (Text) \u0E40\u0E1B\u0E47\u0E19 <b>PrefsSave</b>"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.GameObjectsExistCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -6419953884361442198}
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.PropertyEqualsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -5200451024120167597}
+--- !u!114 &-5673133509470149272
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C\u0E2A\u0E2D\u0E07\u0E44\u0E1F\u0E25\u0E4C\u0E43\u0E19\u0E42\u0E1F\u0E25\u0E40\u0E14\u0E2D\u0E23\u0E4C Assets/Scripts (\u0E04\u0E25\u0E34\u0E01\u0E02\u0E27\u0E32\u0E43\u0E19 Project window \u0E40\u0E25\u0E37\u0E2D\u0E01 Create > MonoBehaviour Script \u0E41\u0E25\u0E49\u0E27\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48\u0E42\u0E04\u0E49\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14\u0E14\u0E49\u0E27\u0E22\u0E42\u0E04\u0E49\u0E14\u0E14\u0E49\u0E32\u0E19\u0E25\u0E48\u0E32\u0E07) \u0E04\u0E25\u0E32\u0E2A GamePreferencesData \u0E40\u0E01\u0E47\u0E1A\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E0A\u0E38\u0E14\u0E40\u0E14\u0E35\u0E22\u0E27\u0E01\u0E31\u0E1A\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 1 \u0E2A\u0E48\u0E27\u0E19 interface IPreferencesStorage \u0E1A\u0E2D\u0E01\u0E41\u0E04\u0E48\u0E27\u0E48\u0E32\u0E17\u0E35\u0E48\u0E40\u0E01\u0E47\u0E1A\u0E17\u0E38\u0E01\u0E41\u0E1A\u0E1A\u0E15\u0E49\u0E2D\u0E07 Save \u0E41\u0E25\u0E30 Load \u0E44\u0E14\u0E49 \u0E44\u0E21\u0E48\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E17\u0E33\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E44\u0E23"
+--- !u!114 &-5200451024120167597
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1261508b749e84eb39e81797b4ee50, type: 3}
+  m_Name: PropertyEqualsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.PropertyEqualsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectName: InputFieldFileName
+  componentTypeName: TMP_InputField
+  propertyPath: m_Text
+  expected: PrefsSave
+--- !u!114 &-5144233523245589899
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5cfc507f6fb8d646aa0670041642b24, type: 3}
+  m_Name: ScriptExistsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.ScriptExistsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  typeName: JsonStorage
+--- !u!114 &-5001579006098605630
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "\u0E04\u0E25\u0E32\u0E2A\u0E2A\u0E32\u0E21\u0E04\u0E25\u0E32\u0E2A\u0E15\u0E48\u0E2D\u0E44\u0E1B\u0E19\u0E35\u0E49 implement interface \u0E40\u0E14\u0E35\u0E22\u0E27\u0E01\u0E31\u0E19 \u0E41\u0E15\u0E48\u0E40\u0E02\u0E35\u0E22\u0E19\u0E44\u0E1F\u0E25\u0E4C\u0E04\u0E19\u0E25\u0E30\u0E23\u0E39\u0E1B\u0E41\u0E1A\u0E1A \u0E15\u0E31\u0E27\u0E08\u0E31\u0E14\u0E01\u0E32\u0E23 (Manager) \u0E08\u0E36\u0E07\u0E40\u0E23\u0E35\u0E22\u0E01 Save \u0E41\u0E25\u0E30 Load \u0E1C\u0E48\u0E32\u0E19 interface \u0E44\u0E14\u0E49\u0E42\u0E14\u0E22\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E23\u0E39\u0E49\u0E27\u0E48\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1F\u0E25\u0E4C\u0E41\u0E1A\u0E1A\u0E44\u0E2B\u0E19 \u0E19\u0E35\u0E48\u0E04\u0E37\u0E2D <b>Polymorphism</b>\n\nSaveLoadManager\n      \u2502  \u0E40\u0E23\u0E35\u0E22\u0E01 Save / Load\n      \u25BC\n\xABinterface\xBB IPreferencesStorage\n      \u25B2            \u25B2             \u25B2\nXmlStorage   JsonStorage   BinaryStorage\n   .xml         .json          .bin"
+--- !u!114 &-4433684998475610631
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "using System.IO;\nusing TMPro;\nusing UnityEngine;\nusing UnityEngine.UI;\n\npublic class SaveLoadManager : MonoBehaviour\n{\n    [SerializeField] TMP_InputField _inputFieldPlayerName, _inputFieldScore;\n    [SerializeField] Slider _sliderMusicVolume, _sliderSFXVolume;\n    [SerializeField] Button _saveButton, _loadButton;\n    [SerializeField] TMP_Dropdown _dropdownSaveType;   // 0 XML, 1 JSON, 2 Binary\n    [SerializeField] TMP_InputField _inputFieldFileName;\n\n    string _saveFolder;\n\n    void Start()\n    {\n        _saveFolder = Path.Combine(Application.persistentDataPath, \"Saves\");\n        Directory.CreateDirectory(_saveFolder);   // no error if it already exists\n        _saveButton.onClick.AddListener(OnSaveClick);\n        _loadButton.onClick.AddListener(OnLoadClick);\n    }\n\n    // pick the storage class and the file path from the dropdown\n    (IPreferencesStorage storage, string path) Resolve()\n    {\n        string name = Path.GetFileName(_inputFieldFileName.text);  // strip folders\n        return _dropdownSaveType.value switch\n        {\n            0 => (new XmlStorage(),    Path.Combine(_saveFolder, name + \".xml\")),\n            1 => (new JsonStorage(),   Path.Combine(_saveFolder, name + \".json\")),\n            _ => (new BinaryStorage(), Path.Combine(_saveFolder, name + \".bin\")),\n        };\n    }\n\n    void OnSaveClick()\n    {\n        var (storage, path) = Resolve();\n        int.TryParse(_inputFieldScore.text, out int score);\n        var data = new GamePreferencesData\n        {\n            playerName = _inputFieldPlayerName.text,\n            score = score,\n            musicVolume = _sliderMusicVolume.value,\n            sfxVolume = _sliderSFXVolume.value\n        };\n        storage.Save(data, path);\n        Debug.Log(\"Saved: \" + path);\n    }\n\n    void OnLoadClick()\n    {\n        var (storage, path) = Resolve();\n        if (!File.Exists(path))\n        {\n            Debug.LogWarning(\"No save file: \" + path);\n            return;\n        }\n        GamePreferencesData data = storage.Load(path);\n        _inputFieldPlayerName.text = data.playerName;\n        _inputFieldScore.text = data.score.ToString();\n        _sliderMusicVolume.value = data.musicVolume;\n        _sliderSFXVolume.value = data.sfxVolume;\n        Debug.Log(\"Loaded: \" + path);\n    }\n}"
+--- !u!114 &-4430697780763663845
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "<b>\u0E1C\u0E31\u0E07\u0E2B\u0E19\u0E49\u0E32\u0E08\u0E2D\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 2</b>\nSave Type      [ Dropdown: XML \u25BC ]\nFile Name      [ PrefsSave ]\nPlayer Name    [ \u0E0A\u0E48\u0E2D\u0E07\u0E01\u0E23\u0E2D\u0E01\u0E02\u0E49\u0E2D\u0E04\u0E27\u0E32\u0E21 ]\nScore          [ \u0E0A\u0E48\u0E2D\u0E07\u0E01\u0E23\u0E2D\u0E01\u0E02\u0E49\u0E2D\u0E04\u0E27\u0E32\u0E21 ]\nMusic Volume   [ Slider ]\nSFX Volume     [ Slider ]\n[ Save ]    [ Load ]"
+--- !u!114 &-4375202261219903141
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "// PrefsSave.json\n{\n    \"playerName\": \"Alice\",\n    \"score\": 120,\n    \"musicVolume\": 75.0,\n    \"sfxVolume\": 40.0\n}"
+--- !u!114 &-4234214159112022092
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 BinaryStorage.cs"
+  Text:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C\u0E0A\u0E37\u0E48\u0E2D BinaryStorage \u0E41\u0E25\u0E49\u0E27\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48\u0E42\u0E04\u0E49\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14\u0E14\u0E49\u0E27\u0E22\u0E42\u0E04\u0E49\u0E14\u0E14\u0E49\u0E32\u0E19\u0E25\u0E48\u0E32\u0E07"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.ScriptExistsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 2859680815658182818}
+--- !u!114 &-3695767800809111895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 6
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 5
+  Title:
+    m_Untranslated: "\u0E40\u0E02\u0E35\u0E22\u0E19\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C SaveLoadManager"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: -7876012431269843913}
+  - {fileID: -4433684998475610631}
+  - {fileID: 5305839122706136044}
+  - {fileID: 2460103313040629367}
+  - {fileID: -3537113414686309450}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &-3537113414686309450
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "<b>\u0E2D\u0E18\u0E34\u0E1A\u0E32\u0E22\u0E42\u0E04\u0E49\u0E14</b>\n\n\u2022 Application.persistentDataPath \u0E04\u0E37\u0E2D\u0E42\u0E1F\u0E25\u0E40\u0E14\u0E2D\u0E23\u0E4C\u0E17\u0E35\u0E48 Unity \u0E08\u0E31\u0E14\u0E43\u0E2B\u0E49\u0E41\u0E15\u0E48\u0E25\u0E30\u0E41\u0E1E\u0E25\u0E15\u0E1F\u0E2D\u0E23\u0E4C\u0E21\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A\u0E40\u0E02\u0E35\u0E22\u0E19\u0E44\u0E1F\u0E25\u0E4C\u0E44\u0E14\u0E49 \u0E1A\u0E19 Windows \u0E2D\u0E22\u0E39\u0E48\u0E43\u0E15\u0E49 AppData\\LocalLow\\[company]\\[product]\n\u2022 Resolve() \u0E40\u0E25\u0E37\u0E2D\u0E01\u0E04\u0E25\u0E32\u0E2A\u0E41\u0E25\u0E30\u0E19\u0E32\u0E21\u0E2A\u0E01\u0E38\u0E25\u0E44\u0E1F\u0E25\u0E4C\u0E08\u0E32\u0E01 Dropdown \u0E44\u0E27\u0E49\u0E17\u0E35\u0E48\u0E40\u0E14\u0E35\u0E22\u0E27 \u0E17\u0E31\u0E49\u0E07 Save \u0E41\u0E25\u0E30 Load \u0E08\u0E36\u0E07\u0E43\u0E0A\u0E49\u0E01\u0E15\u0E34\u0E01\u0E32\u0E40\u0E14\u0E35\u0E22\u0E27\u0E01\u0E31\u0E19\n\u2022 Path.GetFileName \u0E15\u0E31\u0E14\u0E2A\u0E48\u0E27\u0E19\u0E42\u0E1F\u0E25\u0E40\u0E14\u0E2D\u0E23\u0E4C\u0E2D\u0E2D\u0E01 \u0E01\u0E31\u0E19\u0E1C\u0E39\u0E49\u0E43\u0E0A\u0E49\u0E1E\u0E34\u0E21\u0E1E\u0E4C\u0E0A\u0E37\u0E48\u0E2D\u0E41\u0E1A\u0E1A ../ \u0E17\u0E35\u0E48\u0E1E\u0E32\u0E44\u0E1F\u0E25\u0E4C\u0E2D\u0E2D\u0E01\u0E19\u0E2D\u0E01\u0E42\u0E1F\u0E25\u0E40\u0E14\u0E2D\u0E23\u0E4C Saves\n\u2022 File.Exists \u0E01\u0E31\u0E19\u0E01\u0E32\u0E23\u0E42\u0E2B\u0E25\u0E14\u0E44\u0E1F\u0E25\u0E4C\u0E17\u0E35\u0E48\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E40\u0E04\u0E22\u0E40\u0E0B\u0E1F \u0E0B\u0E36\u0E48\u0E07\u0E08\u0E30\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E40\u0E01\u0E34\u0E14 exception"
+--- !u!114 &-3471058673000394255
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E44\u0E1F\u0E25\u0E4C\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2D\u0E22\u0E39\u0E48"
+  Text:
+    m_Untranslated: "\u0E1E\u0E34\u0E21\u0E1E\u0E4C\u0E0A\u0E37\u0E48\u0E2D\u0E44\u0E1F\u0E25\u0E4C\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2D\u0E22\u0E39\u0E48 \u0E41\u0E25\u0E49\u0E27\u0E01\u0E14 Load \u0E04\u0E27\u0E23\u0E40\u0E2B\u0E47\u0E19\u0E04\u0E33\u0E40\u0E15\u0E37\u0E2D\u0E19 No save file \u0E43\u0E19 Console \u0E41\u0E25\u0E30\u0E40\u0E01\u0E21\u0E44\u0E21\u0E48\u0E04\u0E49\u0E32\u0E07"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.LogContainsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 301252742769884001}
+--- !u!114 &-3443465058566126375
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63915dae80de0554382c0b4115941de7, type: 3}
+  m_Name: GameObjectsExistCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.GameObjectsExistCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectNames:
+  - SaveLoadManager
+--- !u!114 &-3428262676060075983
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "using System.IO;\nusing System.Xml.Serialization;\n\npublic class XmlStorage : IPreferencesStorage\n{\n    static readonly XmlSerializer Serializer = new XmlSerializer(typeof(GamePreferencesData));\n\n    public void Save(GamePreferencesData data, string path)\n    {\n        using var writer = new StreamWriter(path);\n        Serializer.Serialize(writer, data);\n    }\n\n    public GamePreferencesData Load(string path)\n    {\n        using var reader = new StreamReader(path);\n        return (GamePreferencesData)Serializer.Deserialize(reader);\n    }\n}"
+--- !u!114 &-3239284582205650958
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1261508b749e84eb39e81797b4ee50, type: 3}
+  m_Name: PropertyEqualsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.PropertyEqualsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectName: DropdownSaveType
+  componentTypeName: TMP_Dropdown
+  propertyPath: m_Options.m_Options.Array.data[1].m_Text
+  expected: JSON
+--- !u!114 &-2653601578794645537
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 JsonStorage.cs"
+  Text:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C\u0E0A\u0E37\u0E48\u0E2D JsonStorage \u0E41\u0E25\u0E49\u0E27\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48\u0E42\u0E04\u0E49\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14\u0E14\u0E49\u0E27\u0E22\u0E42\u0E04\u0E49\u0E14\u0E14\u0E49\u0E32\u0E19\u0E25\u0E48\u0E32\u0E07"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.ScriptExistsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -5144233523245589899}
+--- !u!114 &-2648314776604714714
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E17\u0E33\u0E2A\u0E33\u0E40\u0E19\u0E32 Scene \u0E02\u0E2D\u0E07\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 1"
+  Text:
+    m_Untranslated: "\u0E43\u0E19 Project window \u0E40\u0E25\u0E37\u0E2D\u0E01 Scene \u0E02\u0E2D\u0E07\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 1 \u0E41\u0E25\u0E49\u0E27\u0E01\u0E14 Ctrl+D (Duplicate) \u0E15\u0E31\u0E49\u0E07\u0E0A\u0E37\u0E48\u0E2D\u0E43\u0E2B\u0E21\u0E48\u0E27\u0E48\u0E32 <b>PersistentStorage - XML JSON Binary</b> \u0E41\u0E25\u0E49\u0E27\u0E14\u0E31\u0E1A\u0E40\u0E1A\u0E34\u0E25\u0E04\u0E25\u0E34\u0E01\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E40\u0E1B\u0E34\u0E14"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.SceneOpenCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 5227449231609345397}
+--- !u!114 &-884313940913733889
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "<!-- PrefsSave.xml (xmlns attributes omitted for readability) -->\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<GamePreferencesData>\n  <playerName>Alice</playerName>\n  <score>120</score>\n  <musicVolume>75</musicVolume>\n  <sfxVolume>40</sfxVolume>\n</GamePreferencesData>"
+--- !u!114 &-667610491639866503
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7ab8687edab8fc40a1f40231b03c482, type: 3}
+  m_Name: PlayModeCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.PlayModeCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  playing: 1
+  _entered: 0
+--- !u!114 &-285315264666845342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 2
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 1
+  Title:
+    m_Untranslated: "\u0E04\u0E25\u0E32\u0E2A\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E41\u0E25\u0E30 interface"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: -5673133509470149272}
+  - {fileID: -6139245655802919158}
+  - {fileID: 1050818259415390229}
+  - {fileID: 5246250081655202040}
+  - {fileID: -9076947046484972783}
+  - {fileID: -5001579006098605630}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f107dc6d4c984c45bdafd3bb15f98f0, type: 3}
+  m_Name: Lab2_XmlJsonBinary
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Tutorial
+  m_Version: 0
+  TutorialTitle:
+    m_Untranslated: "\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 2: \u0E1A\u0E31\u0E19\u0E17\u0E36\u0E01\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1F\u0E25\u0E4C XML, JSON \u0E41\u0E25\u0E30 Binary"
+  m_LessonId: 
+  m_Pages:
+    m_Items:
+    - {fileID: 1096440135066710082}
+    - {fileID: -285315264666845342}
+    - {fileID: 7962546108055746688}
+    - {fileID: 6826150968736301899}
+    - {fileID: 7384961153758426142}
+    - {fileID: -3695767800809111895}
+    - {fileID: 3590592602487744182}
+    - {fileID: 245938955840320835}
+  m_SceneManagementBehavior: 1
+  m_ReturnToPreviousScenes: 0
+  m_Scenes: []
+  m_DefaultSceneCameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  m_ProgressTrackingEnabled: 0
+  m_WindowLayout: {fileID: 0}
+  CompletionDialog: {fileID: 0}
+  Initiated:
+    m_PersistentCalls:
+      m_Calls: []
+  PageInitiated:
+    m_PersistentCalls:
+      m_Calls: []
+  GoingBack:
+    m_PersistentCalls:
+      m_Calls: []
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Quit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Scene: {fileID: 0}
+  m_TutorialTitle: 
+  m_FaqEntries: []
+--- !u!114 &101832581478525100
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "\u0E43\u0E19\u0E41\u0E25\u0E47\u0E1A\u0E19\u0E35\u0E49\u0E04\u0E38\u0E13\u0E40\u0E02\u0E35\u0E22\u0E19\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E0A\u0E38\u0E14\u0E40\u0E14\u0E35\u0E22\u0E27\u0E01\u0E31\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1F\u0E25\u0E4C\u0E2A\u0E32\u0E21\u0E23\u0E39\u0E1B\u0E41\u0E1A\u0E1A\u0E1C\u0E48\u0E32\u0E19 interface \u0E40\u0E14\u0E35\u0E22\u0E27 \u0E15\u0E31\u0E27\u0E08\u0E31\u0E14\u0E01\u0E32\u0E23\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E23\u0E39\u0E49\u0E27\u0E48\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1F\u0E25\u0E4C\u0E41\u0E1A\u0E1A\u0E44\u0E2B\u0E19 \u0E40\u0E1E\u0E34\u0E48\u0E21\u0E23\u0E39\u0E1B\u0E41\u0E1A\u0E1A\u0E43\u0E2B\u0E21\u0E48\u0E44\u0E14\u0E49\u0E42\u0E14\u0E22\u0E40\u0E02\u0E35\u0E22\u0E19\u0E04\u0E25\u0E32\u0E2A\u0E17\u0E35\u0E48 implement IPreferencesStorage \u0E40\u0E1E\u0E34\u0E48\u0E21\u0E40\u0E17\u0E48\u0E32\u0E19\u0E31\u0E49\u0E19\n\n\u0E01\u0E25\u0E31\u0E1A\u0E44\u0E1B\u0E17\u0E35\u0E48\u0E2B\u0E19\u0E49\u0E32\u0E15\u0E48\u0E32\u0E07 Tutorials \u0E41\u0E25\u0E49\u0E27\u0E40\u0E25\u0E37\u0E2D\u0E01 \"\u0E04\u0E33\u0E16\u0E32\u0E21\u0E41\u0E25\u0E30\u0E23\u0E32\u0E22\u0E01\u0E32\u0E23\u0E2A\u0E48\u0E07\u0E07\u0E32\u0E19\" \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E15\u0E2D\u0E1A\u0E04\u0E33\u0E16\u0E32\u0E21\u0E41\u0E25\u0E30\u0E15\u0E23\u0E27\u0E08\u0E23\u0E32\u0E22\u0E01\u0E32\u0E23\u0E17\u0E35\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E2A\u0E48\u0E07"
+--- !u!114 &234061258077573917
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2D\u0E2D\u0E01\u0E08\u0E32\u0E01 Play Mode"
+  Text:
+    m_Untranslated: "\u0E01\u0E14\u0E1B\u0E38\u0E48\u0E21 Play \u0E2D\u0E35\u0E01\u0E04\u0E23\u0E31\u0E49\u0E07\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E2B\u0E22\u0E38\u0E14"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.PlayModeCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 5538312554316979286}
+--- !u!114 &245938955840320835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 8
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 7
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E38\u0E1B\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 2"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: 101832581478525100}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &301252742769884001
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 104732cae7304104c9ddb15e0d039462, type: 3}
+  m_Name: LogContainsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.LogContainsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  contains: No save file
+  _seen: 0
+--- !u!114 &1050818259415390229
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "using System;\n\n[Serializable]\npublic class GamePreferencesData\n{\n    public string playerName;\n    public int score;\n    public float musicVolume;\n    public float sfxVolume;\n}"
+--- !u!114 &1096440135066710082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 1
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 0
+  Title:
+    m_Untranslated: "XML, JSON \u0E41\u0E25\u0E30 Binary \u0E15\u0E48\u0E32\u0E07\u0E01\u0E31\u0E19\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E44\u0E23"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: -8964469857120699393}
+  - {fileID: 5819005077470350872}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &1431649402226299441
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e53805e1790e4e43bbb3b5c68f97e33, type: 3}
+  m_Name: ComponentAttachedCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.ComponentAttachedCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectName: SaveLoadManager
+  componentTypeName: SaveLoadManager
+--- !u!114 &2058570529482939800
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2cc77df885cf3847a76512f353a9b3e, type: 3}
+  m_Name: GameObjectsAbsentCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.GameObjectsAbsentCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectNames:
+  - ButtonClear
+  - PlayerPrefsManager
+--- !u!114 &2460103313040629367
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E1C\u0E39\u0E01 UI \u0E43\u0E2B\u0E49\u0E04\u0E23\u0E1A"
+  Text:
+    m_Untranslated: "\u0E25\u0E32\u0E01 UI \u0E44\u0E1B\u0E43\u0E2A\u0E48\u0E0A\u0E48\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E04\u0E2D\u0E21\u0E42\u0E1E\u0E40\u0E19\u0E19\u0E17\u0E4C SaveLoadManager \u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 1 \u0E41\u0E25\u0E30\u0E43\u0E2A\u0E48 DropdownSaveType \u0E01\u0E31\u0E1A InputFieldFileName \u0E40\u0E1E\u0E34\u0E48\u0E21\u0E14\u0E49\u0E27\u0E22 \u0E23\u0E27\u0E21 8 \u0E0A\u0E48\u0E2D\u0E07"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.FieldsAssignedCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 2813379531732262785}
+--- !u!114 &2576273177799032705
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "\u0E40\u0E1B\u0E34\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E32\u0E21\u0E44\u0E1F\u0E25\u0E4C\u0E14\u0E49\u0E27\u0E22 text editor \u0E41\u0E25\u0E49\u0E27\u0E40\u0E17\u0E35\u0E22\u0E1A\u0E01\u0E31\u0E19 \u0E44\u0E1F\u0E25\u0E4C XML \u0E41\u0E25\u0E30 JSON \u0E04\u0E27\u0E23\u0E21\u0E35\u0E2B\u0E19\u0E49\u0E32\u0E15\u0E32\u0E04\u0E25\u0E49\u0E32\u0E22\u0E15\u0E31\u0E27\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E14\u0E49\u0E32\u0E19\u0E25\u0E48\u0E32\u0E07 (\u0E04\u0E48\u0E32\u0E08\u0E23\u0E34\u0E07\u0E02\u0E36\u0E49\u0E19\u0E01\u0E31\u0E1A\u0E17\u0E35\u0E48\u0E01\u0E23\u0E2D\u0E01) \u0E2A\u0E48\u0E27\u0E19\u0E44\u0E1F\u0E25\u0E4C Binary \u0E2D\u0E48\u0E32\u0E19\u0E44\u0E21\u0E48\u0E2D\u0E2D\u0E01 \u0E22\u0E01\u0E40\u0E27\u0E49\u0E19\u0E0A\u0E37\u0E48\u0E2D\u0E1C\u0E39\u0E49\u0E40\u0E25\u0E48\u0E19"
+--- !u!114 &2813379531732262785
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5c85bc506838ef439bf0c7229087647, type: 3}
+  m_Name: FieldsAssignedCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.FieldsAssignedCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectName: SaveLoadManager
+  componentTypeName: SaveLoadManager
+--- !u!114 &2859680815658182818
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5cfc507f6fb8d646aa0670041642b24, type: 3}
+  m_Name: ScriptExistsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.ScriptExistsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  typeName: BinaryStorage
+--- !u!114 &2973703443517610121
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 104732cae7304104c9ddb15e0d039462, type: 3}
+  m_Name: LogContainsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.LogContainsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  contains: 'Saved:'
+  _seen: 0
+--- !u!114 &3590592602487744182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 7
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 6
+  Title:
+    m_Untranslated: "\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E41\u0E25\u0E30\u0E1C\u0E25\u0E17\u0E35\u0E48\u0E04\u0E27\u0E23\u0E44\u0E14\u0E49"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: -7799109473050363495}
+  - {fileID: 4120468889464105272}
+  - {fileID: 2576273177799032705}
+  - {fileID: -4375202261219903141}
+  - {fileID: -884313940913733889}
+  - {fileID: -8594897948497975067}
+  - {fileID: 5476532381535048051}
+  - {fileID: -3471058673000394255}
+  - {fileID: 234061258077573917}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &3942947116789274990
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5cfc507f6fb8d646aa0670041642b24, type: 3}
+  m_Name: ScriptExistsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.ScriptExistsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  typeName: XmlStorage
+--- !u!114 &4120468889464105272
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E1A\u0E31\u0E19\u0E17\u0E36\u0E01\u0E17\u0E31\u0E49\u0E07\u0E2A\u0E32\u0E21\u0E23\u0E39\u0E1B\u0E41\u0E1A\u0E1A"
+  Text:
+    m_Untranslated: "\u0E01\u0E23\u0E2D\u0E01\u0E04\u0E48\u0E32 \u0E40\u0E25\u0E37\u0E2D\u0E01 XML \u0E41\u0E25\u0E49\u0E27\u0E01\u0E14 Save \u0E08\u0E32\u0E01\u0E19\u0E31\u0E49\u0E19\u0E40\u0E25\u0E37\u0E2D\u0E01 JSON \u0E01\u0E14 Save \u0E41\u0E25\u0E30\u0E40\u0E25\u0E37\u0E2D\u0E01 Binary \u0E01\u0E14 Save \u0E08\u0E19\u0E21\u0E35\u0E44\u0E1F\u0E25\u0E4C\u0E04\u0E23\u0E1A \u0E14\u0E39 path \u0E40\u0E15\u0E47\u0E21\u0E43\u0E19 Console \u0E41\u0E25\u0E49\u0E27\u0E40\u0E1B\u0E34\u0E14\u0E42\u0E1F\u0E25\u0E40\u0E14\u0E2D\u0E23\u0E4C Saves \u0E04\u0E27\u0E23\u0E21\u0E35\u0E2A\u0E32\u0E21\u0E44\u0E1F\u0E25\u0E4C \u0E04\u0E37\u0E2D PrefsSave.xml, PrefsSave.json \u0E41\u0E25\u0E30 PrefsSave.bin"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.LogContainsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 2973703443517610121}
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.SavedFilesExistCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 4980416271111048781}
+--- !u!114 &4763143351478926257
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "<b>\u0E17\u0E33\u0E44\u0E21\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E49 BinaryFormatter</b> \u0E15\u0E31\u0E27\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E40\u0E01\u0E48\u0E32\u0E2B\u0E25\u0E32\u0E22\u0E41\u0E2B\u0E48\u0E07\u0E43\u0E0A\u0E49 BinaryFormatter \u0E41\u0E15\u0E48 Unity Manual \u0E23\u0E30\u0E1A\u0E38\u0E27\u0E48\u0E32 API \u0E19\u0E35\u0E49\u0E16\u0E39\u0E01\u0E40\u0E25\u0E34\u0E01\u0E43\u0E0A\u0E49\u0E43\u0E19 .NET \u0E2A\u0E21\u0E31\u0E22\u0E43\u0E2B\u0E21\u0E48\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E21\u0E35\u0E0A\u0E48\u0E2D\u0E07\u0E42\u0E2B\u0E27\u0E48\u0E14\u0E49\u0E32\u0E19\u0E04\u0E27\u0E32\u0E21\u0E1B\u0E25\u0E2D\u0E14\u0E20\u0E31\u0E22\u0E23\u0E49\u0E32\u0E22\u0E41\u0E23\u0E07 \u0E41\u0E25\u0E30\u0E08\u0E30\u0E44\u0E21\u0E48\u0E23\u0E2D\u0E07\u0E23\u0E31\u0E1A\u0E43\u0E19 runtime \u0E02\u0E2D\u0E07 Unity \u0E43\u0E1A\u0E07\u0E32\u0E19\u0E19\u0E35\u0E49\u0E08\u0E36\u0E07\u0E40\u0E02\u0E35\u0E22\u0E19\u0E40\u0E2D\u0E07\u0E14\u0E49\u0E27\u0E22 BinaryWriter \u0E41\u0E25\u0E30 BinaryReader \u0E0B\u0E36\u0E48\u0E07\u0E15\u0E49\u0E2D\u0E07\u0E2D\u0E48\u0E32\u0E19\u0E15\u0E32\u0E21\u0E25\u0E33\u0E14\u0E31\u0E1A field \u0E40\u0E14\u0E35\u0E22\u0E27\u0E01\u0E31\u0E1A\u0E15\u0E2D\u0E19\u0E40\u0E02\u0E35\u0E22\u0E19\u0E40\u0E2A\u0E21\u0E2D"
+--- !u!114 &4980416271111048781
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227fef133fbbac94ba983e0782251e61, type: 3}
+  m_Name: SavedFilesExistCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.SavedFilesExistCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  fileNames:
+  - PrefsSave.xml
+  - PrefsSave.json
+  - PrefsSave.bin
+  _satisfied: 0
+  _startTicks: 0
+--- !u!114 &5099277061971501336
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "using var \u0E1B\u0E34\u0E14\u0E44\u0E1F\u0E25\u0E4C\u0E43\u0E2B\u0E49\u0E40\u0E2D\u0E07\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E08\u0E1A\u0E40\u0E21\u0E18\u0E2D\u0E14 \u0E41\u0E21\u0E49\u0E08\u0E30\u0E40\u0E01\u0E34\u0E14 exception \u0E01\u0E25\u0E32\u0E07\u0E17\u0E32\u0E07 \u0E08\u0E36\u0E07\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E40\u0E23\u0E35\u0E22\u0E01 Close() \u0E40\u0E2D\u0E07 XmlSerializer \u0E15\u0E49\u0E2D\u0E07\u0E01\u0E32\u0E23\u0E04\u0E25\u0E32\u0E2A\u0E17\u0E35\u0E48\u0E21\u0E35 public constructor \u0E41\u0E1A\u0E1A\u0E44\u0E21\u0E48\u0E21\u0E35\u0E1E\u0E32\u0E23\u0E32\u0E21\u0E34\u0E40\u0E15\u0E2D\u0E23\u0E4C\u0E41\u0E25\u0E30 public field \u0E2A\u0E48\u0E27\u0E19 JsonUtility \u0E15\u0E49\u0E2D\u0E07\u0E01\u0E32\u0E23\u0E04\u0E25\u0E32\u0E2A\u0E17\u0E35\u0E48\u0E21\u0E35 [Serializable]"
+--- !u!114 &5227449231609345397
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db600e6b14b2f514aaa8bfe33e9ca443, type: 3}
+  m_Name: SceneOpenCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.SceneOpenCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  sceneName: PersistentStorage - XML JSON Binary
+--- !u!114 &5246250081655202040
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 IPreferencesStorage.cs"
+  Text:
+    m_Untranslated: "\u0E44\u0E1F\u0E25\u0E4C\u0E19\u0E35\u0E49\u0E40\u0E1B\u0E47\u0E19 interface \u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48 MonoBehaviour \u0E43\u0E2B\u0E49\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48\u0E42\u0E04\u0E49\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14\u0E14\u0E49\u0E27\u0E22\u0E42\u0E04\u0E49\u0E14\u0E14\u0E49\u0E32\u0E19\u0E25\u0E48\u0E32\u0E07"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.ScriptExistsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -8726781029943646268}
+--- !u!114 &5305839122706136044
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E15\u0E34\u0E14\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C\u0E17\u0E35\u0E48 GameObject"
+  Text:
+    m_Untranslated: "\u0E25\u0E32\u0E01\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C SaveLoadManager \u0E44\u0E1B\u0E27\u0E32\u0E07\u0E17\u0E35\u0E48 GameObject <b>SaveLoadManager</b>"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.ComponentAttachedCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 1431649402226299441}
+--- !u!114 &5476532381535048051
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E17\u0E14\u0E2A\u0E2D\u0E1A Load"
+  Text:
+    m_Untranslated: "\u0E1B\u0E34\u0E14\u0E40\u0E1B\u0E34\u0E14\u0E40\u0E01\u0E21 \u0E40\u0E25\u0E37\u0E2D\u0E01\u0E23\u0E39\u0E1B\u0E41\u0E1A\u0E1A\u0E44\u0E1F\u0E25\u0E4C\u0E17\u0E35\u0E25\u0E30\u0E41\u0E1A\u0E1A\u0E41\u0E25\u0E49\u0E27\u0E01\u0E14 Load \u0E04\u0E48\u0E32\u0E04\u0E27\u0E23\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E04\u0E23\u0E1A\u0E17\u0E38\u0E01\u0E41\u0E1A\u0E1A \u0E14\u0E39\u0E02\u0E49\u0E2D\u0E04\u0E27\u0E32\u0E21 Loaded: \u0E43\u0E19 Console"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.LogContainsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -9079873050261787320}
+--- !u!114 &5538312554316979286
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7ab8687edab8fc40a1f40231b03c482, type: 3}
+  m_Name: PlayModeCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.PlayModeCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  playing: 0
+  _entered: 0
+--- !u!114 &5548327435441689530
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E25\u0E1A\u0E27\u0E31\u0E15\u0E16\u0E38\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E49"
+  Text:
+    m_Untranslated: "\u0E25\u0E1A <b>ButtonClear</b> \u0E41\u0E25\u0E30 GameObject <b>PlayerPrefsManager</b> \u0E2D\u0E2D\u0E01 (\u0E09\u0E32\u0E01\u0E19\u0E35\u0E49\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E49)"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.GameObjectsAbsentCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 2058570529482939800}
+--- !u!114 &5819005077470350872
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 935228c0fd2628c4db5028980babef0b, type: 3}
+  m_Name: NarrativeParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.NarrativeParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Text:
+    m_Untranslated: "<b>Serialisation</b> \u0E04\u0E37\u0E2D\u0E01\u0E32\u0E23\u0E41\u0E1B\u0E25\u0E07 instance \u0E02\u0E2D\u0E07\u0E04\u0E25\u0E32\u0E2A\u0E40\u0E1B\u0E47\u0E19\u0E25\u0E33\u0E14\u0E31\u0E1A\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E40\u0E02\u0E35\u0E22\u0E19\u0E25\u0E07\u0E44\u0E1F\u0E25\u0E4C\u0E2B\u0E23\u0E37\u0E2D\u0E2A\u0E48\u0E07\u0E1C\u0E48\u0E32\u0E19\u0E40\u0E04\u0E23\u0E37\u0E2D\u0E02\u0E48\u0E32\u0E22 \u0E2A\u0E48\u0E27\u0E19 <b>Deserialisation</b> \u0E04\u0E37\u0E2D\u0E01\u0E32\u0E23\u0E1B\u0E23\u0E30\u0E01\u0E2D\u0E1A\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E19\u0E31\u0E49\u0E19\u0E01\u0E25\u0E31\u0E1A\u0E40\u0E1B\u0E47\u0E19\u0E27\u0E31\u0E15\u0E16\u0E38"
+--- !u!114 &6688900831727796762
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 XmlStorage.cs"
+  Text:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C\u0E0A\u0E37\u0E48\u0E2D XmlStorage \u0E41\u0E25\u0E49\u0E27\u0E41\u0E17\u0E19\u0E17\u0E35\u0E48\u0E42\u0E04\u0E49\u0E14\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14\u0E14\u0E49\u0E27\u0E22\u0E42\u0E04\u0E49\u0E14\u0E14\u0E49\u0E32\u0E19\u0E25\u0E48\u0E32\u0E07"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.ScriptExistsCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: 3942947116789274990}
+--- !u!114 &6826150968736301899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 4
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 3
+  Title:
+    m_Untranslated: "\u0E04\u0E25\u0E32\u0E2A\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A Binary"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: -4234214159112022092}
+  - {fileID: -8595014651549302727}
+  - {fileID: 4763143351478926257}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &6890889233294847976
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63915dae80de0554382c0b4115941de7, type: 3}
+  m_Name: GameObjectsExistCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.GameObjectsExistCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  objectNames:
+  - DropdownSaveType
+--- !u!114 &7384961153758426142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 5
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 4
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E09\u0E32\u0E01\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A\u0E41\u0E25\u0E47\u0E1A\u0E17\u0E35\u0E48 2"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: -2648314776604714714}
+  - {fileID: 5548327435441689530}
+  - {fileID: -6739278673177177298}
+  - {fileID: -5748089463784923521}
+  - {fileID: 7470184216487264421}
+  - {fileID: -4430697780763663845}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &7470184216487264421
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456c7c2b477e4253b9e4faf9ed4b18a9, type: 3}
+  m_Name: InstructionsParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.InstructionsParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  Title:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 SaveLoadManager"
+  Text:
+    m_Untranslated: "\u0E2A\u0E23\u0E49\u0E32\u0E07 GameObject \u0E40\u0E1B\u0E25\u0E48\u0E32\u0E0A\u0E37\u0E48\u0E2D <b>SaveLoadManager</b> (\u0E2A\u0E04\u0E23\u0E34\u0E1B\u0E15\u0E4C\u0E08\u0E30\u0E15\u0E34\u0E14\u0E43\u0E19\u0E2B\u0E19\u0E49\u0E32\u0E16\u0E31\u0E14\u0E44\u0E1B)"
+  m_CriteriaCompletion: 0
+  m_Criteria:
+    m_Items:
+    - Type:
+        m_TypeName: DG322.TutorialCriteria.GameObjectsExistCriterion, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      Criterion: {fileID: -3443465058566126375}
+--- !u!114 &7962546108055746688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Page 3
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.TutorialPage
+  <IndexInTutorial>k__BackingField: 2
+  Title:
+    m_Untranslated: "\u0E04\u0E25\u0E32\u0E2A\u0E2A\u0E33\u0E2B\u0E23\u0E31\u0E1A XML \u0E41\u0E25\u0E30 JSON"
+  m_LegacyParagraphs:
+    m_Items: []
+  m_PageParagraphs:
+  - {fileID: 6688900831727796762}
+  - {fileID: -3428262676060075983}
+  - {fileID: -2653601578794645537}
+  - {fileID: 7982858838474341055}
+  - {fileID: 5099277061971501336}
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: "\u0E16\u0E31\u0E14\u0E44\u0E1B"
+  DoneButton:
+    m_Untranslated: "\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E2A\u0E34\u0E49\u0E19"
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Next
+  m_DoneButton: Done
+--- !u!114 &7982858838474341055
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374796b23b64d7a85bd45b60a78ef97, type: 3}
+  m_Name: CodeSampleParagraph
+  m_EditorClassIdentifier: Unity.Tutorials.Editor::Unity.Tutorials.Editor.Paragraphs.CodeSampleParagraph
+  m_MaskingSettings:
+    m_MaskingEnabled: 0
+    m_UnmaskedViews: []
+    MaskPreset: {fileID: 0}
+  CodeSample: "using System.IO;\nusing UnityEngine;\n\npublic class JsonStorage : IPreferencesStorage\n{\n    public void Save(GamePreferencesData data, string path)\n    {\n        string json = JsonUtility.ToJson(data, true);   // true = pretty print\n        File.WriteAllText(path, json);\n    }\n\n    public GamePreferencesData Load(string path)\n    {\n        string json = File.ReadAllText(path);\n        return JsonUtility.FromJson<GamePreferencesData>(json);\n    }\n}"
+--- !u!114 &8652403972383896401
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5cfc507f6fb8d646aa0670041642b24, type: 3}
+  m_Name: ScriptExistsCriterion
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DG322.TutorialCriteria.ScriptExistsCriterion
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Invalidated:
+    m_PersistentCalls:
+      m_Calls: []
+  isTesting: 0
+  typeName: GamePreferencesData
